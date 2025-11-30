@@ -7,7 +7,7 @@ export default function Page() {
     <div className="page-root">
       <Header />
 
-      <main className="max-w-6xl mx-auto px-6 pt-28 pb-20">
+      <main className="container main-content">
         <section id="hero" className="hero bg-white rounded-2xl p-8 mb-8">
           <div className="flex flex-col md:flex-row items-center gap-6">
             <div className="flex-1">

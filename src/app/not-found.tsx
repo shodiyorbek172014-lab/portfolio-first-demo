@@ -8,7 +8,7 @@ export default function NotFound() {
         <p style={{color:'#6b7280',fontSize:18,marginBottom:20}}>
           Kechirasiz, siz izlayotgan sahifa mavjud emas yoki boshqa joyga ko‘chirib yuborilgan.
         </p>
-        <Link href="/" className="bg-blue-600 text-white px-4 py-2 rounded-lg" style={{textDecoration:'none',display:'inline-block'}}>
+        <Link href="/" className="btn-primary" style={{textDecoration:'none',display:'inline-block'}}>
           Bosh sahifaga qaytish
         </Link>
       </div>

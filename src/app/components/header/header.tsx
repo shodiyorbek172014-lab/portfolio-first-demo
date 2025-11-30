@@ -9,44 +9,44 @@ export default function Header() {
   useThemeSync(theme)
 
   return (
-    <header className="w-full bg-white shadow-md fixed z-50 top-0">
-      <nav className="max-w-6xl mx-auto w-full px-6 py-4 flex justify-between items-center">
-        <Link href="/" className="text-2xl font-bold text-blue-600 hover:text-blue-800 transition">
+    <header className="site-header">
+      <nav className="site-nav container">
+        <Link href="/" className="brand">
           Soliyev
         </Link>
 
-        <ul className="hidden md:flex gap-8 items-center flex-1 justify-center">
+        <ul className="nav-links">
           <li>
-            <Link href="/" className="text-gray-700 hover:text-blue-600 transition font-medium">
+            <Link href="/" className="nav-link">
               Bosh sahifa
             </Link>
           </li>
           <li>
-            <Link href="#about" className="text-gray-700 hover:text-blue-600 transition font-medium">
+            <Link href="#about" className="nav-link">
               Men haqimda
             </Link>
           </li>
           <li>
-            <Link href="#projects" className="text-gray-700 hover:text-blue-600 transition font-medium">
+            <Link href="#projects" className="nav-link">
               Loyihalar
             </Link>
           </li>
           <li>
-            <Link href="#skills" className="text-gray-700 hover:text-blue-600 transition font-medium">
+            <Link href="#skills" className="nav-link">
               Ko'nikmalar
             </Link>
           </li>
           <li>
-            <Link href="#contact" className="text-gray-700 hover:text-blue-600 transition font-medium">
+            <Link href="#contact" className="nav-link">
               Aloqa
             </Link>
           </li>
         </ul>
 
-        <div className="flex items-center gap-2 ml-auto">
+        <div className="nav-controls">
           <Link
             href="#contact"
-            className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-800 transition font-medium hidden md:block hover:shadow-lg transform hover:scale-105"
+            className="btn-primary desktop-only"
           >
             Bog'lanish
           </Link>
@@ -54,7 +54,7 @@ export default function Header() {
           <button
             onClick={() => setOpen(!open)}
             aria-label="Ochiq menyu"
-            className="menu-button md:hidden p-2 rounded-lg transition-all duration-300 text-gray-700 hover:bg-gray-100 dark:hover:bg-zinc-700"
+            className="menu-button mobile-only p-2 rounded-lg transition-all duration-300"
           >
             <svg className={`w-6 h-6 transition-transform duration-300 ${open ? 'rotate-90' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d={open ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16M4 18h16"} />
@@ -64,7 +64,7 @@ export default function Header() {
           <button
             aria-label="Toggle theme"
             onClick={() => setTheme(prev => prev === 'dark' ? 'light' : 'dark')}
-            className="toggle-theme-button p-2 rounded-lg transition-all duration-300 hover:bg-gray-100 dark:hover:bg-zinc-700 transform hover:scale-110"
+            className="toggle-theme-button p-2 rounded-lg"
           >
             {theme === 'dark' ? (
               <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-yellow-400 sun-icon" viewBox="0 0 24 24" fill="currentColor">
@@ -80,30 +80,30 @@ export default function Header() {
       </nav>
 
       {open && (
-        <div className="md:hidden bg-white shadow-md">
-          <ul className="flex flex-col gap-4 p-4">
+        <div className="mobile-menu">
+          <ul className="mobile-menu-list">
             <li>
-              <Link href="/" onClick={() => setOpen(false)} className="block text-gray-700 font-medium">
+              <Link href="/" onClick={() => setOpen(false)} className="mobile-link">
                 Bosh sahifa
               </Link>
             </li>
             <li>
-              <Link href="#about" onClick={() => setOpen(false)} className="block text-gray-700 font-medium">
+              <Link href="#about" onClick={() => setOpen(false)} className="mobile-link">
                 Men haqimda
               </Link>
             </li>
             <li>
-              <Link href="#projects" onClick={() => setOpen(false)} className="block text-gray-700 font-medium">
+              <Link href="#projects" onClick={() => setOpen(false)} className="mobile-link">
                 Loyihalar
               </Link>
             </li>
             <li>
-              <Link href="#skills" onClick={() => setOpen(false)} className="block text-gray-700 font-medium">
+              <Link href="#skills" onClick={() => setOpen(false)} className="mobile-link">
                 Ko'nikmalar
               </Link>
             </li>
             <li>
-              <Link href="#contact" onClick={() => setOpen(false)} className="block text-gray-700 font-medium">
+              <Link href="#contact" onClick={() => setOpen(false)} className="mobile-link">
                 Aloqa
               </Link>
             </li>
